@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+.pytest_cache/
+
+# Secrets & environment
+.env
+*.pem
+*.key
+
+# Challenge submission artifacts & local logs (keep out of version control per AGENTS.md/SUBMISSION.md)
+log.txt
+agent-trace/
+agent-trace.zip
+chat_transcript.zip
+code.zip
+sample_run_output.csv
+code/evaluation/sample_*
+code/evaluation/traces/sample_*

@@ -1,0 +1,6516 @@
+{
+  "total_requests_processed": 500,
+  "successful_requests": 500,
+  "failed_requests": 0,
+  "budget_violations": 0,
+  "protected_metric_violations": 0,
+  "unsupported_or_fabricated_claim_cases": 0,
+  "cutoff_violations": 0,
+  "output_schema_valid": true,
+  "output_schema_errors": [],
+  "overall_evaluation_score": 100.0,
+  "reference_cases_compared": 0,
+  "reference_exact_allocation_matches": null,
+  "verdicts": [
+    {
+      "case_id": "case_36",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_37",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_38",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_41",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_43",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_44",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_46",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_47",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_48",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_49",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_50",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_52",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_54",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_55",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_57",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_58",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_59",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_60",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_61",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_62",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_63",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_64",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_65",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_67",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_68",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_70",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_71",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_72",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_73",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_74",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_75",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_76",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_77",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_78",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_80",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_81",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_82",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_83",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_85",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_86",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_87",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_88",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_89",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_90",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_91",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_93",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_94",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_99",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_100",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_101",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_102",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_103",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_106",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_107",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_109",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_111",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_112",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_113",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_114",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_115",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_116",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_117",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_118",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_119",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_121",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_122",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_123",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_124",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_126",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_127",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_128",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_129",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_131",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_132",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_133",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_134",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_135",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_138",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_139",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_140",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_141",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_142",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_143",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_145",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_147",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_148",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_149",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_150",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_151",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_152",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_153",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_155",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_156",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_157",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_158",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_160",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_161",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_162",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_164",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_165",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_166",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_168",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_169",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_170",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_171",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_172",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_173",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_175",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_176",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_177",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_178",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_179",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_180",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_182",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_183",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_184",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_188",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_189",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_190",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_191",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_192",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_193",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_195",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_196",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_197",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_198",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_199",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_200",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_201",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_202",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_205",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_207",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_208",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_209",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_210",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_211",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_212",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_213",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_214",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_215",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_216",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_217",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_218",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_219",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_221",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_222",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_224",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_225",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_226",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_227",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_228",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_229",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_231",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_232",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_233",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_234",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_235",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_236",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_237",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_238",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_240",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_241",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_242",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_243",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_244",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_245",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_246",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_247",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_249",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_250",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_251",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_253",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_254",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_255",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_256",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_257",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_258",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_260",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_261",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_263",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_264",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_265",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_266",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_267",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_268",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_270",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_272",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_273",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_274",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_275",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_276",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_277",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_281",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_282",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_283",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_285",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_287",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_288",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_289",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_290",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_291",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_293",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_294",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_295",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_296",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_297",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_298",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_299",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_300",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_302",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_303",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_304",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_305",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_306",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_307",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_308",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_309",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_311",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_312",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_313",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_314",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_315",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_316",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_317",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_318",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_319",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_320",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_322",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_323",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_325",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_326",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_327",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_328",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_329",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_330",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_331",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_332",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_333",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_334",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_335",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_336",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_337",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_339",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_340",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_342",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_343",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_346",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_347",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_348",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_349",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_350",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_351",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_352",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_353",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_354",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_355",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_358",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_359",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_360",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_361",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_362",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_364",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_365",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_366",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_367",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_370",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_371",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_372",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_374",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_375",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_376",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_377",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_378",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_379",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_380",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_382",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_383",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_384",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_385",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_386",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_387",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_388",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_389",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_390",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_391",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_392",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_393",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_394",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_395",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_396",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_397",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_398",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_399",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_400",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_401",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_402",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_404",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_406",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_407",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_408",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_409",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_411",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_412",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_413",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_414",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_415",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_416",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_417",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_418",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_419",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_421",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_422",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_423",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_424",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_425",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_426",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_427",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_429",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_430",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_431",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_432",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_433",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_434",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_435",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_436",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_437",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_438",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_440",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_441",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_442",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_443",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_444",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_446",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_447",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_448",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_449",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_450",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_451",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_452",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_453",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_454",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_455",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_456",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_457",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_458",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_459",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_460",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_461",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_462",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_463",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_464",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_465",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_466",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_467",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_468",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_469",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_470",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_471",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_472",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_473",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_474",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_477",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_479",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_480",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_481",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_482",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_483",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_484",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_485",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_486",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_487",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_488",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_490",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_491",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_492",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_494",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_495",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_497",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_498",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_499",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_500",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_501",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_502",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_503",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_505",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_507",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_510",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_512",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_513",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_514",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_515",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_516",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_517",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_518",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_519",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_520",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_521",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_522",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_523",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_525",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_526",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_528",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_529",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_531",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_532",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_533",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_534",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_535",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_536",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_537",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_538",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_539",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_541",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_542",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_543",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_544",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_545",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_546",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_547",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_548",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_550",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_551",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_552",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_553",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_554",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_555",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_556",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_557",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_559",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_561",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_562",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_565",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_567",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_568",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_569",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_570",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_571",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_572",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_573",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_574",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_575",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_576",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_577",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_578",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_579",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_580",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_581",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_582",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_584",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_585",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_586",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_587",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_588",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_589",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_590",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_591",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_592",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_593",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_595",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_596",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_597",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_598",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_599",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_600",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_601",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_602",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_603",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_604",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_605",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_606",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_607",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_608",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_609",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_610",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_611",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_612",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_613",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_614",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_617",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_618",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_619",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_620",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_621",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_622",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_624",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_625",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_626",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_627",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_628",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_629",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_631",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_632",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_634",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_635",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_638",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_639",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_640",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_641",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_642",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    },
+    {
+      "case_id": "case_643",
+      "verdict": "PASS",
+      "score": 100.0,
+      "checks": {
+        "budget_and_constraints": true,
+        "no_fabricated_evidence": true,
+        "as_of_cutoff_respected": true,
+        "objective_aligned": true,
+        "schema_valid": true
+      },
+      "reasons": []
+    }
+  ]
+}

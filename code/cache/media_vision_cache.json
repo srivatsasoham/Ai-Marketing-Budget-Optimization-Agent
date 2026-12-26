@@ -1,0 +1,444 @@
+{
+  "media/apple/android-trade-in-1059952120380116.jpg": {
+    "media_type": "image",
+    "observation_source": "multimodal_visual_inspection",
+    "visual_summary": "Front and back product render of a dark/black iPhone model on a plain white background.",
+    "visible_text": [],
+    "tags": ["dark_device_hero", "black_phone", "front_and_back_render"]
+  },
+  "media/apple/iphone-trade-in-1446205074020714.jpg": {
+    "media_type": "image",
+    "observation_source": "multimodal_visual_inspection",
+    "visual_summary": "Front and back product render of a light silver/white iPhone model on a plain white background.",
+    "visible_text": [],
+    "tags": ["light_silver_device_hero", "silver_phone", "front_and_back_render"]
+  },
+  "media/amul/nashik-scooping-parlour-1931441694681199.jpg": {
+    "media_type": "image",
+    "observation_source": "multimodal_visual_inspection",
+    "visual_summary": "Top 76% shows Amul Scooping Parlour storefront and 'YOUR FAVOURITE FLAVOURS, NOW CLOSER TO YOU.' Bottom 24% prints another store address: 'PLOT NO.-29, GUTTA NO-170, MAHAVEER NAGAR CIDCO WALUJ MAHANAGAR ,SAMBHAJINAGAR,MAHARASHTRA-431136'.",
+    "visible_text": ["Amul", "YOUR FAVOURITE FLAVOURS, NOW CLOSER TO YOU.", "PLOT NO.-29, GUTTA NO-170, MAHAVEER NAGAR CIDCO WALUJ MAHANAGAR ,SAMBHAJINAGAR,MAHARASHTRA-431136"],
+    "tags": ["storefront_photo", "other_store_address_in_bottom_24pct", "requires_top_76pct_crop"]
+  },
+  "media/bose/coastal-sport-open-earbuds-2400310990780695.jpg": {
+    "media_type": "image",
+    "observation_source": "multimodal_visual_inspection",
+    "visual_summary": "Two-panel split lifestyle still showing a wearer in a dark jacket with a close-up side view of a blue Bose Sport Open Earbud clip on the ear.",
+    "visible_text": ["Flex a cool hue", "BOSE", "Sport Open Earbuds"],
+    "tags": ["blue_open_ear_clip", "side_ear_closeup"]
+  },
+  "media/chagee/tiramisu-teas-1-1714832280077078-01.jpg": {
+    "media_type": "image",
+    "observation_source": "multimodal_visual_inspection",
+    "visual_summary": "Polaroid-style still showing a single served cocoa-topped CHAGEE Da Hong Pao Milk Tea with Cap cup alongside a smaller tea texture inset.",
+    "visible_text": ["CHAGEE", "layered, creamy, indulgent", "silky cap & cocoa dusting", "Da Hong Pao tea", "tiramisu Base", "tea'ramisu Da Hong Pao Milk Tea with Cap"],
+    "tags": ["single_served_cocoa_cup", "da_hong_pao_with_cap", "ingredient_inset"]
+  },
+  "media/chagee/tiramisu-teas-1-1714832280077078-02.jpg": {
+    "media_type": "image",
+    "observation_source": "multimodal_visual_inspection",
+    "visual_summary": "Polaroid-style still showing two served CHAGEE Matcha drinks side by side: cup 1 is green-topped tear'amisu Matcha Latte and cup 2 is cocoa-topped tear'amisu Matcha Latte with Cap.",
+    "visible_text": ["CHAGEE", "tea'ramisu Matcha Latte", "tea'ramisu Matcha Latte with Cap", "Matcha tea base", "tiramisu base", "Silky cap"],
+    "tags": ["two_matcha_cups", "green_topped_cup", "cocoa_topped_matcha"]
+  },
+  "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-01.jpg": {
+    "media_type": "image",
+    "observation_source": "multimodal_visual_inspection",
+    "visual_summary": "Product hero showing multiple Stack Leatherette phone case colorways (black, navy, dark red, tan/beige) fanned out on a light background.",
+    "visible_text": ["Stack Leatherette", "A Finer Way To Stack", "DA"],
+    "tags": ["multiple_case_colors", "colorway_lineup"]
+  },
+  "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-03.jpg": {
+    "media_type": "image",
+    "observation_source": "multimodal_visual_inspection",
+    "visual_summary": "Close-up lifestyle shot of a real hand holding a dark-red Stack Leatherette iPhone case with a clearly visible rear camera cutout.",
+    "visible_text": ["DA"],
+    "tags": ["real_hand_dark_red_case", "visible_camera_cutout", "single_in_hand_shot"]
+  },
+  "media/draftkings/battle-royale-app-1697032385453118.jpg": {
+    "media_type": "image",
+    "observation_source": "multimodal_visual_inspection",
+    "visual_summary": "Dark graphic promotional card reading 'INTRODUCING BATTLE ROYALE' with DraftKings NFL partner logo and responsible gaming disclaimer.",
+    "visible_text": ["INTRODUCING", "BATTLE ROYALE", "DRAFT KINGS", "NFL"],
+    "tags": ["battle_royale_promo", "no_session_explainer"]
+  },
+  "media/flipkart/apparel-first-order-2747340085716616.jpg": {
+    "media_type": "image",
+    "observation_source": "multimodal_visual_inspection",
+    "visual_summary": "Studio fashion shot of a male model wearing a black Nike polo shirt and dark trousers on a white background.",
+    "visible_text": ["NIKE"],
+    "tags": ["apparel_still", "no_body_copy_in_image"]
+  },
+  "media/ikea/free-kit-family-context-1336231831609815.jpg": {
+    "media_type": "image",
+    "observation_source": "multimodal_visual_inspection",
+    "visual_summary": "Safety portrait showing a woman holding a cordless drill in front of an upright white dresser while a child plays with blocks, with large written headline 'Anchoring furniture keeps homes safer' at top.",
+    "visible_text": ["Anchoring furniture keeps homes safer"],
+    "tags": ["written_anchoring_safety_headline", "upright_dresser", "family_context"]
+  },
+  "media/ikea/wall-anchoring-general-959169843241535-preview-1881889356124209.jpg": {
+    "media_type": "image",
+    "observation_source": "multimodal_visual_inspection",
+    "visual_summary": "Demonstration still without headline text showing a white chest of drawers tilted forward with all four drawers open while a woman gestures stop.",
+    "visible_text": [],
+    "tags": ["tilted_dresser_open_drawers", "demonstration_visual", "no_headline_text"]
+  },
+  "media/nike/air-monarch-on-and-off-field-1362780035846833.jpg": {
+    "media_type": "image",
+    "observation_source": "multimodal_visual_inspection",
+    "visual_summary": "Side profile product shot of a white Nike Air Monarch IV sneaker with a dark navy contrasting Swoosh and outsole on a white background.",
+    "visible_text": ["AIR"],
+    "tags": ["white_sku", "light_upper", "contrasting_swoosh"]
+  },
+  "media/nike/air-monarch-work-3422506447952881.jpg": {
+    "media_type": "image",
+    "observation_source": "multimodal_visual_inspection",
+    "visual_summary": "Side profile product shot of an all-black Nike Air Monarch IV sneaker (black upper, black Swoosh, black sole) on a white background.",
+    "visible_text": ["AIR"],
+    "tags": ["all_black_sku", "black_shoe"]
+  },
+  "media/nvidia/ai-factory-build-1713723466935127.jpg": {
+    "media_type": "image",
+    "observation_source": "multimodal_visual_inspection",
+    "visual_summary": "Side view of an engineer opening a textured metallic NVIDIA server chassis panel inside a data center rack.",
+    "visible_text": ["NVIDIA"],
+    "tags": ["ai_factory_hardware", "data_center_rack"]
+  },
+  "media/postman/api-platform-finserv-guide-4126846444292440.jpg": {
+    "media_type": "image",
+    "observation_source": "multimodal_visual_inspection",
+    "visual_summary": "Postman guide promo showing a PDF cover titled 'Platform Engineering for Financial Services: From API Sprawl to Governed by Default' and button 'Read the guide'.",
+    "visible_text": ["POSTMAN", "A faster way to tame API sprawl.", "Platform engineering tips for a growing API footprint.", "Read the guide", "Platform Engineering for Financial Services: From API Sprawl to Governed by Default"],
+    "tags": ["finserv_edition_cover", "financial_services_label"]
+  },
+  "media/postman/api-platform-guide-908447204974668.jpg": {
+    "media_type": "image",
+    "observation_source": "multimodal_visual_inspection",
+    "visual_summary": "Postman guide promo showing a general PDF cover titled 'API Platform Engineering: From API Sprawl to Governed by Default' without any Financial Services label.",
+    "visible_text": ["POSTMAN", "A faster way to tame API sprawl.", "Platform engineering tips for a growing API footprint.", "Read the guide", "API Platform Engineering: From API Sprawl to Governed by Default"],
+    "tags": ["general_engineering_cover", "no_finserv_label"]
+  },
+  "media/puma/app-early-access-1829335934289583.jpg": {
+    "media_type": "image",
+    "observation_source": "multimodal_visual_inspection",
+    "visual_summary": "Editorial lifestyle photo of two models in patterned athletic wear and red sneakers with a white PUMA leaping cat logo in the top left.",
+    "visible_text": [],
+    "tags": ["puma_lifestyle", "early_access_visual"]
+  },
+  "media/ramp/ai-cost-ownership-2699190287187759.jpg": {
+    "media_type": "image",
+    "observation_source": "multimodal_visual_inspection",
+    "visual_summary": "Ramp UI card reading 'AI costs. Clearer ownership. See spend by team, project or key where available.' showing $884K spent this week and Claude Opus 4.6 breakdown.",
+    "visible_text": ["ramp", "AI costs. Clearer ownership.", "See spend by team, project or key where available.", "$884K spent this week", "Claude Opus 4.6", "984M Total tokens consumed"],
+    "tags": ["team_project_key_ownership", "cost_ownership_artwork"]
+  },
+  "media/ramp/ai-spend-visibility-29895819873336825.jpg": {
+    "media_type": "image",
+    "observation_source": "multimodal_visual_inspection",
+    "visual_summary": "Ramp UI card reading 'AI spend changed. Know why. Trace changes by provider and model.' showing Cursor $1,090 and 2.46B Output tokens.",
+    "visible_text": ["ramp", "AI spend changed. Know why.", "Trace changes by provider and model.", "AI token spend", "Cursor $1,090", "2.46B Output tokens"],
+    "tags": ["provider_and_model_tracing", "spend_visibility_artwork"]
+  },
+  "media/renault/discover-kangoo-28046608111677272.jpg": {
+    "media_type": "image",
+    "observation_source": "multimodal_visual_inspection",
+    "visual_summary": "Studio shot of a white Renault van on a gray studio backdrop with generic title 'RENAULT KANGOO VAN' and license plate 'KANGOO VAN'.",
+    "visible_text": ["RENAULT KANGOO VAN", "KANGOO VAN"],
+    "tags": ["generic_kangoo_van_title", "no_electric_trim_label"]
+  },
+  "media/renault/kangoo-electric-test-drive-958576530566999.jpg": {
+    "media_type": "image",
+    "observation_source": "multimodal_visual_inspection",
+    "visual_summary": "Outdoor shot of a white Renault van parked beside a blue building with explicit title 'RENAULT KANGOO E-TECH ELECTRIC'.",
+    "visible_text": ["RENAULT KANGOO E-TECH ELECTRIC"],
+    "tags": ["explicit_etech_electric_trim", "etech_electric_artwork"]
+  },
+  "media/target/apple-watch-series-12-1413050974101019.jpg": {
+    "media_type": "image",
+    "observation_source": "multimodal_visual_inspection",
+    "visual_summary": "Close-up of two Apple Watch Series 12 units (front showing 62 bpm heart rate sensor screen, back showing green optical sensor) with headline 'The most accurate heart rate sensing in a wearable.'",
+    "visible_text": ["New", "The most accurate heart rate sensing in a wearable.", "WATCH SERIES 12"],
+    "tags": ["apple_watch_closeup", "heart_rate_headline"]
+  },
+  "media/amazon/grocery-feeding-a-household-1075967455322605.mp4": {
+    "media_type": "video",
+    "observation_source": "multimodal_visual_inspection",
+    "visual_summary": "00:00-00:04 woman at doorway with Amazon Grocery bags and app screen; 00:05-00:10 woman at shared family meal table with kids in soccer jerseys eating sandwiches and fruit; 00:11-00:14 grocery bag 'Spend less. Smile more.'",
+    "segments": [
+      {"start_ms": 0, "end_ms": 4900, "description": "Doorway with Amazon Grocery bags and mobile app screen 'Low prices, every day.'"},
+      {"start_ms": 4900, "end_ms": 10500, "description": "Shared family meal table with kids eating sandwiches and fresh fruit."},
+      {"start_ms": 10500, "end_ms": 14000, "description": "Amazon Grocery paper bag end card 'Spend less. Smile more.'"}
+    ],
+    "tags": ["shared_meal_table", "family_table_sequence"]
+  },
+  "media/amazon/grocery-fiber-staples-1651592216504856.mp4": {
+    "media_type": "video",
+    "observation_source": "multimodal_visual_inspection",
+    "visual_summary": "00:00-00:04 woman at doorway and mobile app screen; 00:05-00:10 solo kitchen-counter sequence with woman holding mug and husband drinking green smoothie at counter; 00:11-00:14 grocery bag 'Spend less. Smile more.'",
+    "segments": [
+      {"start_ms": 0, "end_ms": 4900, "description": "Doorway with Amazon Grocery bags and mobile app screen."},
+      {"start_ms": 4900, "end_ms": 10500, "description": "Solo kitchen-counter sequence with husband drinking green juice."},
+      {"start_ms": 10500, "end_ms": 14000, "description": "Amazon Grocery paper bag end card 'Spend less. Smile more.'"}
+    ],
+    "tags": ["solo_kitchen_counter_sequence", "no_family_meal_table"]
+  },
+  "media/att/bring-your-phone-video-1001434886017838.mp4": {
+    "media_type": "video",
+    "observation_source": "multimodal_visual_inspection",
+    "visual_summary": "00:01-00:05 shows unpriced 'Same phones. New plan.' with fanned phones; 00:07-00:11 shows 'AT&T unlimited starting at $25/mo per line for 4 lines' with four phones.",
+    "segments": [
+      {"start_ms": 1700, "end_ms": 5400, "description": "Unpriced 'Same phones. New plan.' proposition and fanned phones."},
+      {"start_ms": 7200, "end_ms": 11600, "description": "Priced 'AT&T unlimited starting at $25/mo per line for 4 lines' with four-line qualifier."}
+    ],
+    "tags": ["same_phones_segment_1700_5400", "price_and_four_line_segment_7200_11600"]
+  },
+  "media/barnes-and-noble/calico-critters-cozy-cottage-1540755104503237.mp4": {
+    "media_type": "video",
+    "observation_source": "multimodal_visual_inspection",
+    "visual_summary": "15s Calico Critters Red Roof Cozy Cottage commercial showing children playing with the dollhouse and product packaging end card.",
+    "segments": [],
+    "tags": ["cozy_cottage_playset"]
+  },
+  "media/cadbury/secret-santa-jeff-6s-1654608049659933.mp4": {
+    "media_type": "video",
+    "observation_source": "multimodal_visual_inspection",
+    "visual_summary": "Live presenter at physical 'Cadbury Secret Santa Postal Service' booth holding purple board reading 'Send a free gift secretly'.",
+    "segments": [
+      {"start_ms": 0, "end_ms": 6059, "description": "Live presenter in physical Postal Service booth holding purple 'Send a free gift secretly' board."}
+    ],
+    "tags": ["live_postal_booth", "physical_postal_service_sign", "purple_gift_message_board"]
+  },
+  "media/cadbury/secret-santa-shushing-santa-10s-4489686971290814.mp4": {
+    "media_type": "video",
+    "observation_source": "multimodal_visual_inspection",
+    "visual_summary": "Silent purple animated graphic card opening at 00:00-00:01 with 'Send a free gift secretly to someone special.' and 'Search Cadbury Secret Santa', followed by animated Santa shushing.",
+    "segments": [
+      {"start_ms": 0, "end_ms": 10005, "description": "Graphic card with gift promise and 'Search Cadbury Secret Santa' from 00:00, animated Santa shushing."}
+    ],
+    "tags": ["silent_graphic_cut", "gift_promise_0s", "search_cadbury_secret_santa_0s"]
+  },
+  "media/cursor/demo-first-review-1533986461599660.mp4": {
+    "media_type": "video",
+    "observation_source": "multimodal_visual_inspection",
+    "visual_summary": "00:00-00:03 presenter visibly seated at an open Apple laptop explaining running multiple agents; ends on Cursor logo.",
+    "segments": [
+      {"start_ms": 0, "end_ms": 3000, "description": "Presenter visibly working at an open laptop."}
+    ],
+    "tags": ["presenter_at_open_laptop", "work_session_opening"]
+  },
+  "media/cursor/review-agent-work-faster-1594766782215046.mp4": {
+    "media_type": "video",
+    "observation_source": "multimodal_visual_inspection",
+    "visual_summary": "00:00-00:02 man in olive-green sweater speaking across a wooden table with laptop out of frame; 00:06+ cuts to second speaker at laptop.",
+    "segments": [
+      {"start_ms": 0, "end_ms": 2900, "description": "Green-sweater discussion shot with laptop out of frame."}
+    ],
+    "tags": ["green_sweater_discussion_no_laptop"]
+  },
+  "media/github/automate-release-notes-1123269653856922.mp4": {
+    "media_type": "video",
+    "observation_source": "multimodal_visual_inspection",
+    "visual_summary": "GitHub Copilot App automation demo: 00:02.7-00:06.2 shows 'New automation' setup modal with Name, Trigger, Time of day, Prompt fields; 00:08.7-00:11.6 shows generated 'Release notes draft — August 17–21, 2026' with 'Highlights' section.",
+    "segments": [
+      {"start_ms": 2700, "end_ms": 6200, "description": "'New automation' setup modal with Name, Trigger, Time of day, Day of week, and Prompt trigger fields."},
+      {"start_ms": 8700, "end_ms": 11600, "description": "Generated 'Release notes draft — August 17–21, 2026' showing the 'Highlights' section."}
+    ],
+    "tags": ["setup_modal_2700_6200", "highlights_draft_8700_11600"]
+  },
+  "media/hersheys/creme-bars-15s-1419606686685883.mp4": {
+    "media_type": "video",
+    "observation_source": "multimodal_visual_inspection",
+    "visual_summary": "00:00-00:03 commuter-story opening with train rider on subway holding and biting Hershey's Salted Caramel Creme bar.",
+    "segments": [
+      {"start_ms": 0, "end_ms": 3100, "description": "Train rider on subway holding Hershey's Creme bar."}
+    ],
+    "tags": ["commuter_train_rider_holding_bar"]
+  },
+  "media/hersheys/creme-bars-6s-1071196952278470.mp4": {
+    "media_type": "video",
+    "observation_source": "multimodal_visual_inspection",
+    "visual_summary": "00:00-00:01 close-up hand holding legible 'HERSHEY'S Salted Caramel Creme' wrapper, then Affogato wrapper, then dancers.",
+    "segments": [
+      {"start_ms": 0, "end_ms": 3100, "description": "Opening close-up of hand holding legible Salted Caramel Creme wrapper at 00:00."}
+    ],
+    "tags": ["legible_salted_caramel_wrapper_opening"]
+  },
+  "media/jbl/soundgear-sisters-getaway-1148597707925628.mp4": {
+    "media_type": "video",
+    "observation_source": "multimodal_visual_inspection",
+    "visual_summary": "Lifestyle getaway vlog of two sisters traveling, attending festival, and running a 5K with JBL Soundgear Clips.",
+    "segments": [],
+    "tags": ["lifestyle_getaway"]
+  },
+  "media/jbl/soundgear-sisters-training-1022795287549995.mp4": {
+    "media_type": "video",
+    "observation_source": "multimodal_visual_inspection",
+    "visual_summary": "00:00.4-00:04.4 forward-facing outdoor running footage with text 'Signed up for a 5K with my runner sister... accidentally joined training camp'; 00:31.7-00:35.8 side-on profile view of runner moving outdoors showing the blue open-ear JBL clip on her ear.",
+    "segments": [
+      {"start_ms": 400, "end_ms": 4400, "description": "Forward-facing outdoor running footage with training camp overlay."},
+      {"start_ms": 31700, "end_ms": 35800, "description": "Side-on profile view while moving showing the blue open-ear JBL clip positioned on the ear."}
+    ],
+    "tags": ["forward_facing_running_400_4400", "side_profile_blue_clip_31700_35800"]
+  },
+  "media/lovable/tools-that-fit-15s-2671352843267916.mp4": {
+    "media_type": "video",
+    "observation_source": "multimodal_visual_inspection",
+    "visual_summary": "00:00-00:05 shows 'Still sorting shifts in the group chat?' problem and typing prompt 'Create a shared shift schedule with attendance and leave'; 00:06-00:11 shows populated weekly shift schedule UI ('This week Thu 12 - Sun 15').",
+    "segments": [
+      {"start_ms": 0, "end_ms": 5200, "description": "Original group-chat shift sorting problem and prompt box."},
+      {"start_ms": 6300, "end_ms": 11500, "description": "Populated weekly shift schedule UI ('This week', crew rows, attendance, time off)."}
+    ],
+    "tags": ["group_chat_prompt_0_5200", "populated_weekly_schedule_6300_11500"]
+  },
+  "media/red-bull/festive-plans-1-1141689365129194.mp4": {
+    "media_type": "video",
+    "observation_source": "multimodal_visual_inspection",
+    "visual_summary": "Animated holiday sleigh video featuring Red Bull Zero and The Pink Edition cans.",
+    "segments": [],
+    "tags": ["animated_festive_cans"]
+  },
+  "media/samsung/fold8-keep-group-chats-1127073049896464.mp4": {
+    "media_type": "video",
+    "observation_source": "multimodal_visual_inspection",
+    "visual_summary": "00:00-00:04 'SAMSUNG presents / switchers' cast-led discussion about green bubbles and RCS messaging.",
+    "segments": [],
+    "tags": ["samsung_presents_cast_opening", "rcs_messaging"]
+  },
+  "media/samsung/fold8-quick-share-2640137879781161.mp4": {
+    "media_type": "video",
+    "observation_source": "multimodal_visual_inspection",
+    "visual_summary": "00:00-00:05.2 'SAMSUNG presents / switchers' cast-led living-room opening; 00:07.8-00:12.0 hands unfolding Galaxy Z Fold8 showing screen explicitly labeled 'Quick Share'.",
+    "segments": [
+      {"start_ms": 0, "end_ms": 5200, "description": "Cast-led living-room opening with 'SAMSUNG presents' and 'switchers' title."},
+      {"start_ms": 7800, "end_ms": 12000, "description": "Unfolded Fold8 screen explicitly labeled 'Quick Share' demonstrating AirDrop compatibility."}
+    ],
+    "tags": ["samsung_presents_opening_0_5200", "quick_share_screen_7800_12000"]
+  },
+  "media/starbucks/scheduled-pickup-1094349916323568.mp4": {
+    "media_type": "video",
+    "observation_source": "multimodal_visual_inspection",
+    "visual_summary": "00:00-00:01 woman holding iced green coffee 'Coffee break? We've got you.'; 00:02-00:04 phone shot 'Order ahead in the app'; 00:04-00:07.8 working pickup-time selector ('Pick the time that works for you', 'ASAP in 3-6 mins', '11:10-11:15', '11:15-11:20').",
+    "segments": [
+      {"start_ms": 0, "end_ms": 4000, "description": "Coffee break hook and 'Order ahead in the app' phone shot (00:02-00:04)."},
+      {"start_ms": 4000, "end_ms": 7800, "description": "Working pickup-time selector dropdown on screen ('ASAP in 3-6 mins', '11:10-11:15')."},
+      {"start_ms": 0, "end_ms": 10005, "description": "Full-length video including order-ahead phone shot and working pickup-time selector."}
+    ],
+    "tags": ["order_ahead_4s", "working_pickup_time_selector_4000_7800", "full_length_has_selector"]
+  },
+  "media/stripe/get-paid-without-code-956203527035969.mp4": {
+    "media_type": "video",
+    "observation_source": "multimodal_visual_inspection",
+    "visual_summary": "00:20-00:24.5 purple title card reading 'Start selling in minutes with payment links' and 'stripe Get started today' (no checkout or payment-method list in 20.7s-24.5s window).",
+    "segments": [
+      {"start_ms": 20700, "end_ms": 24500, "description": "Readable purple Payment Links title card 'Start selling in minutes with payment links' (no checkout list)."}
+    ],
+    "tags": ["purple_payment_links_title_card_20700_24500"]
+  },
+  "media/stripe/share-a-payment-link-1683921193299585.mp4": {
+    "media_type": "video",
+    "observation_source": "multimodal_visual_inspection",
+    "visual_summary": "00:21-00:25.8 presenter overlay over readable Stripe example checkout UI showing 'Payment method' radio list (Card, AU BECS Direct Debit, WeChat, Alipay).",
+    "segments": [
+      {"start_ms": 21000, "end_ms": 25800, "description": "Readable example checkout page with visible Payment method list (Card, AU BECS Direct Debit, WeChat, Alipay)."}
+    ],
+    "tags": ["readable_checkout_and_payment_method_list_21000_25800"]
+  },
+  "media/best-buy/garmin-holiday-smartwatch-gift-2496253980905304.jpg": {
+    "media_type": "image",
+    "observation_source": "multimodal_visual_inspection",
+    "visual_summary": "Garmin Fenix smartwatch on yellow gift tag against blue holiday background with large 'Save $250' headline and ornaments.",
+    "visible_text": ["Save $250", "FENIX", "GARMIN"],
+    "tags": ["peer_price_discount_250", "garmin_smartwatch"]
+  },
+  "media/dunkin/app-linked-breakfast-bundle-preview-3066598337020872.jpg": {
+    "media_type": "image",
+    "observation_source": "multimodal_visual_inspection",
+    "visual_summary": "Creator holding breakfast sandwich and iced coffee with overlay text 'trying Dunkin's $6 Meal Deal'.",
+    "visible_text": ["trying Dunkin's $6 Meal Deal", "DUNKIN"],
+    "tags": ["peer_6_dollar_meal_deal", "breakfast_bundle"]
+  },
+  "media/lindt/christmas-gifts-delivered-1155160400293009.jpg": {
+    "media_type": "image",
+    "observation_source": "multimodal_visual_inspection",
+    "visual_summary": "Red holiday tree and wrapped gift boxes with headline 'Lindt Chocolate Gifts Delivered to your Door'.",
+    "visible_text": ["Lindt", "Chocolate Gifts Delivered to your Door"],
+    "tags": ["peer_direct_delivery_gift", "holiday_gift_boxes"]
+  },
+  "media/meesho/first-order-offer-953573607005202.jpg": {
+    "media_type": "image",
+    "observation_source": "multimodal_visual_inspection",
+    "visual_summary": "Product catalog still of red/cream ethnic outfit set with catalog SKU s-10022669.",
+    "visible_text": ["s-10022669"],
+    "tags": ["peer_product_catalog", "bundled_first_order_discount"]
+  },
+  "media/meesho/returning-shopper-offer-1452758810354364.jpg": {
+    "media_type": "image",
+    "observation_source": "multimodal_visual_inspection",
+    "visual_summary": "Product catalog still of purple and gold balloons with catalog SKU s-100891401.",
+    "visible_text": ["s-100891401"],
+    "tags": ["peer_returning_shopper_promo"]
+  },
+  "media/new-balance/holiday-footwear-in-store-29554070647538336.jpg": {
+    "media_type": "image",
+    "observation_source": "multimodal_visual_inspection",
+    "visual_summary": "Three New Balance shopping bags with headline 'Up to 40% off select styles' and holiday validity terms.",
+    "visible_text": ["NB", "Up to 40% off select styles"],
+    "tags": ["peer_40pct_off_sale", "in_store_promo"]
+  },
+  "media/gong-cha-vietnam/mint-series-drinks-preview-1803877917548951.jpg": {
+    "media_type": "image",
+    "observation_source": "multimodal_visual_inspection",
+    "visual_summary": "Pastel blue holiday layout displaying three Mint Series iced drinks with Oreo cookie garnish and 'Mint' script title.",
+    "visible_text": ["Mint"],
+    "tags": ["peer_triple_mint_drinks", "vietnamese_promo"]
+  },
+  "media/square/merchant-payment-setup-1430259711995845.jpg": {
+    "media_type": "image",
+    "observation_source": "multimodal_visual_inspection",
+    "visual_summary": "Counter checkout scene with headline 'Easy to set up. Ready to sell.'",
+    "visible_text": ["Easy to set up. Ready to sell."],
+    "tags": ["peer_pos_setup", "in_person_checkout"]
+  },
+  "media/square/stored-card-invoice-workflow-1035355455972728.jpg": {
+    "media_type": "image",
+    "observation_source": "multimodal_visual_inspection",
+    "visual_summary": "In-store Square POS terminal transaction with headline 'Switch to Square and get paid faster.'",
+    "visible_text": ["Square", "Switch to Square and get paid faster."],
+    "tags": ["peer_pos_billing", "stored_card_workflow"]
+  },
+  "media/anker-soundcore/aeroclip-open-ear-lifestyle-preview-1018299103893792.jpg": {
+    "media_type": "image",
+    "observation_source": "multimodal_visual_inspection",
+    "visual_summary": "Close-up of decorative open-ear clip earbud styled on ear with ANKER logo.",
+    "visible_text": ["ANKER"],
+    "tags": ["peer_open_ear_style", "ear_closeup"]
+  },
+  "media/anker-soundcore/aeroclip-reviewer-call-clarity-preview-2595000334340609.jpg": {
+    "media_type": "image",
+    "observation_source": "multimodal_visual_inspection",
+    "visual_summary": "Tech reviewer holding black open-ear clip earbud toward camera with subtitle 'The Anker'.",
+    "visible_text": ["The Anker"],
+    "tags": ["peer_reviewer_endorsement", "call_clarity_claim"]
+  },
+  "media/ford-pro-uk/e-transit-custom-grant-1446723580690528.jpg": {
+    "media_type": "image",
+    "observation_source": "multimodal_visual_inspection",
+    "visual_summary": "Delivery crew unloading white electric Ford van with text 'CLOCK IN, FULLY CHARGED / ALL-ELECTRIC FORD E-TRANSIT CUSTOM'.",
+    "visible_text": ["CLOCK IN, FULLY CHARGED", "Discover more today", "ALL-ELECTRIC FORD E-TRANSIT CUSTOM", "READY SET Ford"],
+    "tags": ["peer_electric_van_grant", "commercial_fleet"]
+  },
+  "media/ford-pro-uk/ranger-72-hour-test-drive-1346224535237521.jpg": {
+    "media_type": "image",
+    "observation_source": "multimodal_visual_inspection",
+    "visual_summary": "Orange pickup truck outdoors with text 'DO MORE. BOOK A 72HR TEST DRIVE. / FORD RANGER PLUG-IN HYBRID' and What Car award badges.",
+    "visible_text": ["DO MORE. BOOK A 72HR TEST DRIVE.", "FORD RANGER PLUG-IN HYBRID", "READY SET Ford"],
+    "tags": ["peer_72hr_test_drive", "award_badge"]
+  },
+  "media/google-pixel/hilight-messaging-feature-preview-1961730711459941.jpg": {
+    "media_type": "image",
+    "observation_source": "multimodal_visual_inspection",
+    "visual_summary": "Close-up of smartphone camera bar glowing cyan LED above green messaging bubble reading 'You're glowing 10:01 AM'.",
+    "visible_text": ["You're glowing", "10:01 AM"],
+    "tags": ["peer_pixel_camera_led", "messaging_feature_bubble"]
+  }
+}
